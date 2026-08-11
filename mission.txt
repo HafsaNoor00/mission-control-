@@ -1,0 +1,3 @@
+{'id': 6017, 'title': 'file handling', 'category': 'office work', 'priority': 'very urgent', 'effort': '30', 'completed': False, 'status': 'active'}
+{'id': 5688, 'title': 'class practice', 'category': 'sports', 'priority': 'urgent', 'effort': '45', 'completed': False, 'status': 'active'}
+{'id': 3581, 'title': 'python learning', 'category': 'learning', 'priority': 'normal', 'effort': '60', 'completed': False, 'status': 'active'}
